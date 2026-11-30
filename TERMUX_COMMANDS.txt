@@ -1,0 +1,17 @@
+RED TIGER FORCE - WEB INTELLIGENCE
+TERMUX COMMANDS
+
+GitHub installation:
+pkg update && pkg upgrade -y
+pkg install python git -y
+git clone https://github.com/c24rtfofficial/WEB-INTELLIGENCE.git
+cd WEB-INTELLIGENCE
+pip install -r requirements.txt
+python main.py
+
+ZIP installation:
+Extract the ZIP, enter the extracted WEB-INTELLIGENCE directory in Termux, then run:
+pip install -r requirements.txt
+python main.py
+
+Do not upload __pycache__ or *.pyc files.
